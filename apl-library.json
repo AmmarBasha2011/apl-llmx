@@ -1,20 +1,20 @@
 {
-  "name": "llmx",
-  "package": "llmx",
-  "version": "1.0.0",
-  "title": "مكتبة llmx — مكتبة llmx للغة APL للغة APL",
-  "description": "مكتبة llmx للغة APL. كلمات عربية للغة APL تلف حزمة llmx.",
-  "entry": "llmx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llmx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llmx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llmx"
+ "name": "llmx",
+ "package": "llmx",
+ "version": "1.0.0",
+ "title": "مكتبة llmx للغة APL",
+ "description": "مكتبة llmx للغة APL. كلمات عربية للغة APL تلف حزمة llmx.",
+ "entry": "llmx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llmx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llmx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llmx"
 }
