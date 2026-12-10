@@ -3,7 +3,7 @@
  "package": "llmx",
  "version": "1.0.0",
  "title": "مكتبة llmx للغة APL",
- "description": "مكتبة llmx للغة APL. كلمات عربية للغة APL تلف حزمة llmx.",
+ "description": "توليد النصوص بنماذج اللغة بأسماء عربية: المولّدات وعدّ الرموز.",
  "entry": "llmx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
